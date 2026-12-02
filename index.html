@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WAR HUNTER-X</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
+<canvas id="c"></canvas>
+<section id="menu" class="glass">
+  <h1>WAR HUNTER-X</h1><p class="sub">THE LAST HUNTER</p>
+  <div class="row"><button class="pill sel" data-g="m">Kael — Male</button><button class="pill" data-g="f">Lyra — Female</button></div>
+  <p id="cdesc" class="desc"></p>
+  <input id="name" maxlength="14" placeholder="Nama karakter" value="Hunter">
+  <div class="row"><button id="play" class="cta">MULAI</button><button id="cont" class="pill" hidden>Lanjutkan</button></div>
+  <small>© 2026 WAR HUNTER-X STUDIO. All Rights Reserved.</small>
+</section>
+<div id="hud" hidden>
+  <div class="glass bars"><div id="who"></div>
+    <div class="bar hp"><i id="hp"></i></div><div class="bar st"><i id="st"></i></div><div class="bar hg"><i id="hg"></i></div>
+    <div id="sup"></div></div>
+  <div class="glass quest" id="quest"></div>
+  <div class="glass skill"><b>RMB</b> Skill <span id="cd"></span></div>
+  <div id="zone"></div><div id="msg"></div><div id="bars"></div>
+  <div class="hint">WASD gerak · Shift lari · Space lompat · Klik kiri serang · Klik kanan skill · E makan · M peta · Esc jeda</div>
+</div>
+<canvas id="map" width="420" height="420" hidden></canvas>
+<section id="pause" class="glass" hidden>
+  <h2>Dijeda</h2>
+  <label>Sensitivitas kamera <input id="sens" type="range" min="1" max="10" value="5"></label>
+  <label>Field of View <input id="fov" type="range" min="50" max="100" value="70"></label>
+  <div class="row"><button id="resume" class="cta">LANJUT</button><button id="quit" class="pill">Simpan &amp; Keluar</button></div>
+</section>
+<script type="module" src="js/main.js"></script>
+</body></html>
